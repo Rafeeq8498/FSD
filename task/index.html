@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap-grid.min.css" integrity="sha512-dOjUSaLkr6G2pwQ7ry9juX+iXw5602zg1kg8yH+guR3uSEidGyCnOEQnGlr7xwu/8WE+pVm1ZNqaIs5ETTIJQg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js" integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<title>Lovibond – Water Testing Solutions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+body{
+    background:#f5f9fc;
+    color:#1f2937;
+}
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ---------- BUTTON ---------- */
+.btn{
+    background:#0b3a66;
+    color:#fff;
+    padding:12px 24px;
+    border-radius:6px;
+    border:none;
+    font-weight:600;
+    cursor:pointer;
+}
+.btn-outline{
+    background:#fff;
+    color:#0b3a66;
+    border:2px solid #0b3a66;
+}
+
+/* ---------- HERO ---------- */
+.hero{
+    background:linear-gradient(120deg,#e6f6fd,#cfeefe);
+    padding:60px 0;
+}
+.hero-grid{
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+.logo{
+    font-weight:700;
+    margin-bottom:15px;
+}
+.hero h1{
+    font-size:36px;
+    margin-bottom:15px;
+}
+.hero p{
+    font-size:15px;
+    margin-bottom:25px;
+    color:#334155;
+}
+.hero-buttons{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+.hero-img{
+    height:320px;
+    background:#bcdff3;
+    border-radius:10px;
+}
+
+/* ---------- TRUST STRIP ---------- */
+.trust-strip{
+    background:#062b4c;
+    color:#fff;
+    padding:20px 0;
+}
+.trust-items{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+    text-align:center;
+    gap:15px;
+    font-size:13px;
+}
+
+/* ---------- PROBLEM SECTION ---------- */
+.section{
+    padding:60px 0;
+}
+.section h2{
+    text-align:center;
+    font-size:28px;
+    margin-bottom:10px;
+}
+.section-sub{
+    text-align:center;
+    font-size:14px;
+    color:#475569;
+    margin-bottom:40px;
+}
+.split-box{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+}
+.img-box{
+    background:#dbeafe;
+    border-radius:10px;
+    height:260px;
+}
+.list{
+    font-size:14px;
+}
+.list li{
+    margin-bottom:10px;
+}
+
+/* ---------- CTA ---------- */
+.center{
+    text-align:center;
+    margin-top:30px;
+}
+
+/* ---------- INDUSTRIES ---------- */
+.tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    justify-content:center;
+}
+.tag{
+    background:#eaf3fb;
+    padding:8px 14px;
+    border-radius:20px;
+    font-size:13px;
+}
+
+/* ---------- APPLICATIONS ---------- */
+.app-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+.app-list li{
+    margin-bottom:8px;
+}
+
+/* ---------- FEATURES ---------- */
+.features{
+    background:#e9f7ff;
+}
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+.feature-card{
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+}
+.feature-card h4{
+    margin:10px 0;
+}
+
+/* ---------- MADE IN INDIA ---------- */
+.two-cards{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+.card{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+}
+.card h4{
+    margin-bottom:10px;
+}
+
+/* ---------- TESTIMONIAL ---------- */
+.testimonials{
+    background:#f8fbff;
+}
+.quote-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.quote{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    font-size:14px;
+}
+
+/* ---------- WHY CHOOSE ---------- */
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+    text-align:center;
+}
+
+/* ---------- STANDARDS ---------- */
+.standards{
+    background:linear-gradient(120deg,#e6f6fd,#cfeefe);
+    text-align:center;
+}
+.badges{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    justify-content:center;
+    margin-bottom:25px;
+}
+.badge{
+    background:#fff;
+    padding:8px 14px;
+    border-radius:20px;
+    font-size:13px;
+}
+
+/* ---------- FINAL CTA ---------- */
+.final-cta{
+    background:#062b4c;
+    color:#fff;
+    padding:50px 0;
+}
+.final-grid{
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:30px;
+    align-items:center;
+}
+.footer-img{
+    height:220px;
+    background:#1e4f7a;
+    border-radius:10px;
+}
+
+/* ---------- FOOTER ---------- */
+.footer-bottom{
+    background:#fff;
+    padding:20px;
+    text-align:center;
+    font-weight:600;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:900px){
+    .hero-grid,.split-box,.app-grid,.two-cards,.final-grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container hero-grid">
+    <div>
+        <div class="logo">Lovibond</div>
+        <h1>Reliable Water Testing Solutions for Every Industry in India</h1>
+        <p>BIS & WHO aligned instruments, reagents and kits for accurate and compliant water analysis.</p>
+        <div class="hero-buttons">
+            <button class="btn-outline">Speak to a Water Testing Expert</button>
+            <button class="btn">Download Water Testing Catalogue</button>
+            <img src="" alt="">
+        </div>
+    </div>
+    <div class="hero-img"></div>
+</div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="trust-strip">
+<div class="container trust-items">
+    <div>ISO Certified</div>
+    <div>100+ Years Experience</div>
+    <div>500+ Labs</div>
+    <div>100+ Parameters</div>
+    <div>24x7 Support</div>
+    <div>Pan-India Presence</div>
+</div>
+</section>
+
+<!-- PROBLEM -->
+<section class="section">
+<div class="container">
+    <h2>Reliable Water Testing Solutions for Every Industry in India</h2>
+    <p class="section-sub">If water testing is slow or inconsistent, the problem isn’t your team — it’s the tools.</p>
+
+    <div class="split-box">
+        <div class="img-box"></div>
+        <ul class="list">
+            <li>Results vary between samples or labs</li>
+            <li>Operators struggle with complex instruments</li>
+            <li>Old OTO methods fail BIS chlorine compliance</li>
+            <li>Imported kits fail in Indian field conditions</li>
+            <li>Testing large volumes is slow and inefficient</li>
+        </ul>
+    </div>
+
+    <div class="center">
+        <button class="btn">Get the Right Water Testing Solution</button>
+    </div>
+</div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="section">
+<div class="container">
+    <h2>Industries we serve</h2>
+    <p class="section-sub">Lovibond solutions are trusted across</p>
+    <div class="tags">
+        <span class="tag">QC Laboratories</span>
+        <span class="tag">Municipal Water Boards</span>
+        <span class="tag">PHED Projects</span>
+        <span class="tag">Pollution Control Boards</span>
+        <span class="tag">Industrial Water Treatment</span>
+        <span class="tag">Food & Beverage</span>
+        <span class="tag">Swimming Pools</span>
+        <span class="tag">Pharmaceutical & Chemical</span>
+    </div>
+    <div class="center">
+        <button class="btn">See Solutions for Your Industry</button>
+    </div>
+</div>
+</section>
+
+<!-- EVERYTHING -->
+<section class="section features">
+<div class="container">
+    <h2>Everything You Need in One Place</h2>
+    <div class="feature-grid">
+        <div class="feature-card"><h4>Full Range of Instruments</h4><p>Photometers, meters & incubators</p></div>
+        <div class="feature-card"><h4>In-House Reagents</h4><p>BIS & WHO compliant accuracy</p></div>
+        <div class="feature-card"><h4>Build-Your-Own Kits</h4><p>Customised for Indian needs</p></div>
+        <div class="feature-card"><h4>Indian Conditions</h4><p>Reliable in heat & dust</p></div>
+        <div class="feature-card"><h4>Pan-India Support</h4><p>On-site demos & service</p></div>
+    </div>
+    <div class="center">
+        <button class="btn">Explore Our Product Portfolio</button>
+    </div>
+</div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+<div class="container final-grid">
+    <div>
+        <h2>Start Your Water Testing Journey</h2>
+        <p>Our experts help you choose the right instruments and kits.</p>
+        <div class="hero-buttons">
+            <button class="btn-outline">Speak to a Water Testing Expert</button>
+            <button class="btn">Download Catalogue</button>
+            <img src="" alt="">
+        </div>
+    </div>
+    <div class="footer-img"></div>
+</div>
+</section>
+
+<div class="footer-bottom">
+    Free Demo &nbsp;&nbsp; | &nbsp;&nbsp; Book Now
+</div>
+
+</body>
+</html>
